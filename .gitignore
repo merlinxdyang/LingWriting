@@ -1,0 +1,23 @@
+# Local tools and operating systems
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.vscode/
+.idea/
+.env
+.env.*
+
+# Manuscripts and private material
+/private/
+/manuscripts/
+/drafts/
+*.docx
+*.doc
+*.pdf
+*.pages
+*.bib
+*.tex
+*.xlsx
+*.csv

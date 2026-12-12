@@ -1,0 +1,8 @@
+{
+  "name": "lingwriting",
+  "version": "1.0.0",
+  "description": "Draft and revise linguistics papers in English and Chinese. Protect linguistic data and trace claims to evidence.",
+  "author": { "name": "LingWriting contributors" },
+  "repository": "https://github.com/merlinxdyang/LingWriting",
+  "license": "MIT"
+}

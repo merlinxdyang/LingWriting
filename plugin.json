@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "lingwriting",
+  "version": "1.0.0",
+  "description": "Plan, draft and revise linguistics papers in English and Chinese with explicit checks on evidence and inference."
+}

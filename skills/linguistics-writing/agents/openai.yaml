@@ -1,0 +1,4 @@
+interface:
+  display_name: "LingWriting"
+  short_description: "Draft and revise linguistics papers in English or Chinese"
+  default_prompt: "Use $linguistics-writing to revise this passage around its strongest linguistic evidence and flag any unsupported inference."
